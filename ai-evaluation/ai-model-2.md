@@ -1,7 +1,7 @@
 # AI Model 2
 
-**Model used:** TODO (must be a DIFFERENT AI model from model 1; name and version)
-**Date run:** TODO
+**Model used:** Claude
+**Date run:** 2026/12/5
 **Links given to the AI:** repo and video must be PUBLIC before you run this.
 
 ---
@@ -18,7 +18,6 @@ Our topic is "Who Writes the Rules for Powerful AI?" (the December 2026 push to 
 Please evaluate our project and suggest a grade using the rubric below.
 
 GitHub repository: TODO
-YouTube video: TODO
 
 IMPORTANT: Before you grade, tell me exactly which things you were actually able to open and read (the README, each folder, the commit history, Issues, pull requests, Discussions, the video itself or only its title/description/transcript). Do not guess about anything you could not see. For each score, say what evidence you used, and mark any score as "uncertain" if it depends on something you could not check. If you cannot access the video, do not score video-specific items such as time limit or member participation; say they could not be assessed.
 
@@ -42,4 +41,3 @@ Please give me:
 
 ## AI response (paste the full, unedited response below)
 
-TODO: paste the complete response here.
