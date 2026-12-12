@@ -4,8 +4,8 @@
 
 ## Team
 
-| Name | Student number | GitHub username |
-|------|----------------|-----------------|
+| Name | Student number |
+|------|----------------|
 | Muffin Aybar | 107362253 |
 | Ignacio Morales Hermosilla | 122079262 |
 ## Video
