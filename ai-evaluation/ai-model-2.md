@@ -41,3 +41,22 @@ Please give me:
 
 ## AI response (paste the full, unedited response below)
 
+What I could access: README, folder structure, SOURCES.md, script and slides. I could not watch the video (no link provided), and I could not see commit history, Issues, pull requests or Discussions.
+
+Scores
+
+Category	Score	Evidence
+Content & Presentation	5/25	The topic is recent and relevant, and the script is well sourced. But no video was available, so time limit, member participation and delivery could not be assessed. Score reflects written materials only. (uncertain)
+GitHub Collaboration	10/25	The repo is well organized and the README is mostly complete. I saw no evidence of commits from all members, Issues, branches, pull requests or Discussion activity, and the README still has TODO placeholders for names and the video link.
+AI Evaluation Setup	25/25	Full prompt, rubric included, specific context, and an instruction to state what the AI could access. Strong and clearly written in the team's own words.
+Reflection Quality	24/25	Follows the required A1-A5 and B1-B4 structure, with specific, honest examples such as the conflicting EU dates.
+
+Total: 64/100
+
+Strengths: (1) a timely topic with a Canadian angle; (2) claims traceable to sources, with a fact-check table; (3) a thoughtful, neutral discussion question.
+
+Improvements, by marks at stake: (1) publish the public video, worth up to about 20 marks; (2) show real collaboration from every member on GitHub; (3) remove the remaining TODOs.
+
+Possible factual issues: several sources are snippet-only; the Lieu bill details are unverified.
+
+Two things worth knowing. A grader following my prompt probably wouldn't give 24/25 to a reflection that still contains TODOs and unfilled A1-A5 sections, so that score would likely be lower on a real run. And the low Content and GitHub scores are realistic for right now, because the video and the collaboration evidence don't exist yet. Once they do, those are the marks you can actually earn.
