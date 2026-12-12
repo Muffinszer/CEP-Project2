@@ -12,14 +12,14 @@
 ## A1. AI Model 1: Summary
 - **Model used:** ChatGPT
 - **Scores suggested:** Content & Presentation 2 /25 · GitHub Collaboration 15 /25 · AI Evaluation Setup 20 /25 · Reflection Quality 22 /25 · 
-- **Main strengths it pointed out:** TODO
-- **What it said to improve:** TODO
+- **Main strengths it pointed out:** Liked that we provided multiple files for each model's response to keep it consise.
+- **What it said to improve:** Placeholder youtube link is the main concern
 
 ## A2. AI Model 2: Summary
 - **Model used:** Claude
 - **Scores suggested:** Content & Presentation 5 /25 · GitHub Collaboration 10 /25 · AI Evaluation Setup 25 /25 · Reflection Quality 24 /25 ·
-- **Main strengths it pointed out:** TODO
-- **What it said to improve:** TODO
+- **Main strengths it pointed out:** Reflection quality
+- **What it said to improve:** No video, again. aside from that it actually had nothing else against.
 
 ## A3. Comparison: What Was Similar? What Was Different?
 - **Where the two models agreed:** Similar-ish grades
