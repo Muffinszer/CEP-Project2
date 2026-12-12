@@ -6,10 +6,8 @@
 
 | Name | Student number | GitHub username |
 |------|----------------|-----------------|
-| TODO | TODO | TODO |
-| TODO | TODO | TODO |
-| TODO | TODO | TODO |
-
+| Muffin Aybar | 107362253 |
+| Ignacio Morales Hermosilla | 122079262 |
 ## Video
 
 **YouTube (PUBLIC):** TODO: paste link here after uploading, and double-check it is set to Public.
