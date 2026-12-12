@@ -39,7 +39,7 @@ Please give me:
 
 ---
 
-## AI response (paste the full, unedited response below)
+## AI response
 
 1. Repository access and verification
 Repository: Muffinszer/CEP-Project2

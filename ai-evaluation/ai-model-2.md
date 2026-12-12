@@ -39,7 +39,7 @@ Please give me:
 
 ---
 
-## AI response (paste the full, unedited response below)
+## AI response
 
 What I could access: README, folder structure, SOURCES.md, script and slides. I could not watch the video (no link provided), and I could not see commit history, Issues, pull requests or Discussions.
 
