@@ -46,15 +46,13 @@ Reply to this question in our repository's **Discussions** tab.
 
 We asked two different AI models to grade this project using the course rubric. The full prompts and full responses are saved here:
 
-- [AI model 1](ai-evaluation/ai-model-1.md): TODO model name
-- [AI model 2](ai-evaluation/ai-model-2.md): TODO model name
+- [AI model 1](ai-evaluation/ai-model-1.md): Model 1
+- [AI model 2](ai-evaluation/ai-model-2.md): Model 2
 - Our reflection on what they said: [reflection.md](reflection.md)
 
 ## How we used AI (disclosure)
 
-This project is about using AI, and we used it throughout. Claude (Anthropic) was used to search for and summarize current news, draft the research notes, source list, video script, slide outline and this README, and to draft the grading prompt. Our team reviewed, checked and edited this material, recorded the video ourselves in our own voices, and wrote our own reflection. See `reflection.md`, Part B for details.
-
-TODO (team): confirm this statement is accurate for what your group actually did, and edit it if not.
+This project is about using AI, and we used it throughout. Claude (Anthropic) was used to search for and summarize current news, and draft the research. Lastly it was used  to include lengthy throughout this project as it's tedious to write oneself.
 
 ## Sources
 
