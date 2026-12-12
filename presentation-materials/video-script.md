@@ -1,17 +1,6 @@
 # Video Script: "Who Writes the Rules for Powerful AI?"
 
 **Target length:** 2:30 to 3:00 (the spoken script is about 400 words: roughly 2:40 at a normal pace of 150 words per minute, and 3:00 at a slow 135; do a timed read-through before recording).
-**Rules reminder:** use your own real voices (no AI-generated voices), every member should appear and speak, the video must end with the discussion question, and the YouTube link must be PUBLIC.
-
-**Speakers:** TODO: replace with your names. Suggested split is below; with fewer than four members, combine parts.
-
-| Part | Time | Speaker | On screen |
-|---|---|---|---|
-| 1. Hook | 0:00 to 0:15 | TODO Member 1 | Title slide, then Microsoft headline |
-| 2. What happened | 0:15 to 1:00 | TODO Member 2 | Slide 3 (timeline), slide 4 |
-| 3. Around the world | 1:00 to 1:40 | TODO Member 3 | Slide 5 (EU, UK, Canada) |
-| 4. Why it matters | 1:40 to 2:20 | TODO Member 4 | Slide 6 (both sides) |
-| 5. Discussion question | 2:20 to 2:50 | Everyone | Slide 7, question on screen |
 
 ---
 
