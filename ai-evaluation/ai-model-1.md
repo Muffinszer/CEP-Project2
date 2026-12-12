@@ -1,8 +1,8 @@
 # AI Model 1
 
-**Model used:** TODO (name and version, e.g. Claude ... / ChatGPT ... / Gemini ...)
-**Date run:** TODO
-**Links given to the AI:** repo and video must be PUBLIC before you run this.
+**Model used:** ChatGPT
+**Date run:** 2026/5/12
+**Links given to the AI:** https://github.com/Muffinszer/CEP-Project2
 
 ---
 
@@ -17,7 +17,7 @@ Our topic is "Who Writes the Rules for Powerful AI?" (the December 2026 push to 
 
 Please evaluate our project and suggest a grade using the rubric below.
 
-GitHub repository: TODO
+GitHub repository: https://github.com/Muffinszer/CEP-Project2
 YouTube video: TODO
 
 IMPORTANT: Before you grade, tell me exactly which things you were actually able to open and read (the README, each folder, the commit history, Issues, pull requests, Discussions, the video itself or only its title/description/transcript). Do not guess about anything you could not see. For each score, say what evidence you used, and mark any score as "uncertain" if it depends on something you could not check. If you cannot access the video, do not score video-specific items such as time limit or member participation; say they could not be assessed.
@@ -42,4 +42,4 @@ Please give me:
 
 ## AI response (paste the full, unedited response below)
 
-TODO: paste the complete response here.
+
